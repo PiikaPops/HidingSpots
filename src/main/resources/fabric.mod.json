@@ -1,0 +1,18 @@
+{
+    "schemaVersion": 1,
+    "id": "hidingspots",
+    "version": "${version}",
+    "name": "HidingSpots",
+    "description": "Compteur des cachettes Tropimon trouvées (et chromatiques), avec un tableau de bord des trouvailles.",
+    "authors": ["Popi"],
+    "license": "MIT",
+    "environment": "client",
+    "entrypoints": {
+        "client": ["com.hidingspots.HidingSpotsClient"]
+    },
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "fabric-api": ">=0.100.0",
+        "minecraft": "~1.21.1"
+    }
+}
